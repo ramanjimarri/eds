@@ -1,5 +1,11 @@
 mountpoints:
+<<<<<<< HEAD
   /:
     url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-xwalk/main"
     type: "markup"
     suffix: ".html"
+=======
+/:
+url:
+https://drive.google.com/drive/folders/1_qIhZesoJcOiHmR2KzxPE-FxUEHIIhGd
+>>>>>>> d9dd2f0 (Add fstab.yaml for EDS)
